@@ -1,2 +1,6 @@
-# 这是EPG订阅列表，用于生成M3U结果频道菜单信息
-https://peterhchina.github.io/iptv/EPG.xml
+# 这是接口黑名单列表，符合关键字的接口将被拦截，一个关键字一行
+/audio/
+_audio.
+playtv-live.ifeng.com
+bxtv.3a.ink
+061899.xyz
