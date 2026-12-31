@@ -1,6 +1,7 @@
 # 这是本地源列表，一行一个源，格式为：频道名称,接口地址
-# 如果有多个本地源文件，可以在config目录下创建local目录进行存放，支持txt/m3u文件格式
-# 支持设置白名单：接口后添加$!
-# The local source list, one line per source, format: channel name, interface address
-# Support setting whitelist: add $! after the interface
-# If there are multiple local source files, you can create a local directory under the config directory for storage, supporting txt/m3u file formats
+# 支持设置白名单：接口后添加$!（跳过测速并固定排在最前）
+凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv$!
+凤凰中文,http://31.43.191.125:8080/restream/restream/34629$!
+凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv$!
+凤凰资讯,http://31.43.191.125:8080/restream/restream/34641$!
+凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv$!
